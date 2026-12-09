@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "Ages 8\u201312",
       "title": "How does a chatbot actually *work?*",
-      "image": "site/ai.jpg",
+      "image": "ssh/ai.jpg",
       "seconds": 3.4
     },
     {
@@ -21,7 +21,7 @@
       "title": "It writes one *token* at a time",
       "seconds": 4.4,
       "body": "A token is a word or part of a word.",
-      "image": "site/ai.jpg"
+      "image": "ssh/ai.jpg"
     },
     {
       "kind": "point",
@@ -34,7 +34,7 @@
     {
       "kind": "cta",
       "title": "Free chatbot activity sheet",
-      "image": "site/ai.jpg",
+      "image": "ssh/ai.jpg",
       "seconds": 4
     }
   ],
@@ -43,5 +43,5 @@
   "accentColor": "#FFC93C",
   "textColor": "#FFFFFF",
   "music": "music/calm-lofi.mp3",
-  "musicStartSeconds": 12
+  "musicStartSeconds": 24
 }

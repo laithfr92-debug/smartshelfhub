@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "For parents & teachers",
       "title": "How do you explain *AI* to a kid?",
-      "image": "site/ai.jpg",
+      "image": "ssh/ai.jpg",
       "seconds": 3.4
     },
     {
@@ -13,7 +13,7 @@
       "title": "AI is *software*",
       "seconds": 4.4,
       "body": "It runs on ordinary computers. It has no feelings or wishes.",
-      "image": "site/ai.jpg"
+      "image": "ssh/ai.jpg"
     },
     {
       "kind": "point",
@@ -29,12 +29,12 @@
       "title": "Can it handle *new* examples?",
       "seconds": 4.4,
       "body": "If it only works on its practice pictures, it just memorized them.",
-      "image": "site/ai-book.jpg"
+      "image": "ssh/ai.jpg"
     },
     {
       "kind": "cta",
       "title": "Free activity sheet + kids' guide",
-      "image": "site/ai.jpg",
+      "image": "ssh/ai.jpg",
       "seconds": 4
     }
   ],

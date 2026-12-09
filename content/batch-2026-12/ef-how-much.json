@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "Emergency fund",
       "title": "How much should your emergency fund *be?*",
-      "image": "site/emergency-fund.jpg",
+      "image": "ssh/emergency-fund.jpg",
       "seconds": 3.4
     },
     {
@@ -21,7 +21,7 @@
       "title": "Use the *biggest* one",
       "seconds": 4.4,
       "body": "Example: a $600 car repair means a $600 starter fund. Use your own numbers.",
-      "image": "site/emergency-fund.jpg"
+      "image": "ssh/emergency-fund.jpg"
     },
     {
       "kind": "point",
@@ -34,7 +34,7 @@
     {
       "kind": "cta",
       "title": "Pick your number with the free guide",
-      "image": "site/emergency-fund.jpg",
+      "image": "ssh/emergency-fund.jpg",
       "seconds": 4
     }
   ],
@@ -43,5 +43,5 @@
   "accentColor": "#F2C14E",
   "textColor": "#FFFFFF",
   "music": "music/calm-lofi.mp3",
-  "musicStartSeconds": 12
+  "musicStartSeconds": 24
 }

@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "Credit card debt",
       "title": "Snowball or avalanche: which plan is *yours?*",
-      "image": "site/credit-card-debt.jpg",
+      "image": "ssh/credit-card-debt.jpg",
       "seconds": 3.2
     },
     {
@@ -55,7 +55,7 @@
     {
       "kind": "cta",
       "title": "Free planner + the full guide",
-      "image": "site/credit-card-debt.jpg",
+      "image": "ssh/credit-card-debt.jpg",
       "seconds": 4
     }
   ],

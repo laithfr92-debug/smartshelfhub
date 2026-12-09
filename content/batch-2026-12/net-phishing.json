@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "Spot the trick",
       "title": "\"You won a free game! Click here!\" *Should you?*",
-      "image": "site/internet.jpg",
+      "image": "ssh/internet.jpg",
       "seconds": 3.4
     },
     {
@@ -29,12 +29,12 @@
       "title": "Stop. Tell a *grown-up.*",
       "seconds": 4.4,
       "body": "Don't click or reply. It's not your fault. Even adults get fooled.",
-      "image": "site/internet.jpg"
+      "image": "ssh/internet.jpg"
     },
     {
       "kind": "cta",
       "title": "Free phishing activity sheet",
-      "image": "site/internet.jpg",
+      "image": "ssh/internet.jpg",
       "seconds": 4
     }
   ],
@@ -43,5 +43,5 @@
   "accentColor": "#3DDC97",
   "textColor": "#FFFFFF",
   "music": "music/calm-lofi.mp3",
-  "musicStartSeconds": 24
+  "musicStartSeconds": 34
 }

@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "For parents",
       "title": "Is ChatGPT safe for kids *8\u201312?*",
-      "image": "site/ai.jpg",
+      "image": "ssh/ai.jpg",
       "seconds": 3.4
     },
     {
@@ -13,7 +13,7 @@
       "title": "Not made for kids under *13*",
       "seconds": 4.4,
       "body": "OpenAI says so. With a younger child, an adult should be the one using it.",
-      "image": "site/ai.jpg"
+      "image": "ssh/ai.jpg"
     },
     {
       "kind": "point",
@@ -29,12 +29,12 @@
       "title": "Use it *together*",
       "seconds": 4.4,
       "body": "With the adult at the keyboard.",
-      "image": "site/ai-book.jpg"
+      "image": "ssh/ai.jpg"
     },
     {
       "kind": "cta",
       "title": "Full parent guide (checked Oct 2026)",
-      "image": "site/ai.jpg",
+      "image": "ssh/ai.jpg",
       "seconds": 4
     }
   ],
@@ -43,5 +43,5 @@
   "accentColor": "#FFC93C",
   "textColor": "#FFFFFF",
   "music": "music/calm-lofi.mp3",
-  "musicStartSeconds": 24
+  "musicStartSeconds": 0
 }

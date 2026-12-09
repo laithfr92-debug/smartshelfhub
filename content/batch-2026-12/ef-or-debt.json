@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "Tight paycheck",
       "title": "Extra money: savings or credit card *first?*",
-      "image": "site/emergency-fund.jpg",
+      "image": "ssh/emergency-fund.jpg",
       "seconds": 3.4
     },
     {
@@ -47,7 +47,7 @@
     {
       "kind": "cta",
       "title": "How to do both on a tight paycheck",
-      "image": "site/emergency-fund.jpg",
+      "image": "ssh/emergency-fund.jpg",
       "seconds": 4
     }
   ],
@@ -56,5 +56,5 @@
   "accentColor": "#F2C14E",
   "textColor": "#FFFFFF",
   "music": "music/calm-lofi.mp3",
-  "musicStartSeconds": 24
+  "musicStartSeconds": 0
 }

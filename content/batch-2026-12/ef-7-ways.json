@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "Emergency fund",
       "title": "Saving feels impossible on a tight budget? Start *here.*",
-      "image": "site/emergency-fund.jpg",
+      "image": "ssh/emergency-fund.jpg",
       "seconds": 3.4
     },
     {
@@ -29,12 +29,12 @@
       "title": "Pause *one* bill for 90 days",
       "seconds": 4.4,
       "body": "Send that amount to savings. After three months, decide if you even miss it.",
-      "image": "site/emergency-fund.jpg"
+      "image": "ssh/emergency-fund.jpg"
     },
     {
       "kind": "cta",
       "title": "Free tracker + 4 more ideas",
-      "image": "site/emergency-fund.jpg",
+      "image": "ssh/emergency-fund.jpg",
       "seconds": 4
     }
   ],

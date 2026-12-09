@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "For parents",
+      "title": "Are game coins *real* money?",
+      "image": "ssh/money-life-skills.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Short answer",
+      "title": "*Yes*",
+      "seconds": 4.4,
+      "body": "Game coins and in-app purchases cost real dollars.",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Before tapping buy",
+      "title": "Stop and *think*",
+      "seconds": 4.4,
+      "body": "Is it a need or a want?",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Then",
+      "title": "Save up step by *step*",
+      "seconds": 4.4,
+      "body": "For the thing they really want.",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Money Life Skills for Kids, ages 8\u201312",
+      "image": "ssh/money-life-skills.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#0F3D2E",
+  "accentColor": "#FFD23F",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 12
+}

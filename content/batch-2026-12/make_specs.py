@@ -1,16 +1,19 @@
 import json, os
 H = os.path.dirname(os.path.abspath(__file__))
 B = {
- "money_cc": dict(bg="#0B1E33", ac="#F5C542", cover="site/credit-card-debt.jpg", url="smartshelfhub.com"),
- "money_ef": dict(bg="#0E3B3F", ac="#F2C14E", cover="site/emergency-fund.jpg", url="smartshelfhub.com"),
- "ai": dict(bg="#1E1B4B", ac="#FFC93C", cover="site/ai.jpg", url="smartshelfhub.com"),
- "pc": dict(bg="#0F2E4A", ac="#FF9F1C", cover="site/computers.jpg", url="smartshelfhub.com"),
- "net": dict(bg="#0B2A3C", ac="#3DDC97", cover="site/internet.jpg", url="smartshelfhub.com"),
+ "money_cc": dict(bg="#0B1E33", ac="#F5C542", cover="ssh/credit-card-debt.jpg", url="smartshelfhub.com"),
+ "money_ef": dict(bg="#0E3B3F", ac="#F2C14E", cover="ssh/emergency-fund.jpg", url="smartshelfhub.com"),
+ "ai": dict(bg="#1E1B4B", ac="#FFC93C", cover="ssh/ai.jpg", url="smartshelfhub.com"),
+ "pc": dict(bg="#0F2E4A", ac="#FF9F1C", cover="ssh/computers.jpg", url="smartshelfhub.com"),
+ "kids_money": dict(bg="#0F3D2E", ac="#FFD23F", cover="ssh/money-life-skills.jpg", url="smartshelfhub.com"),
+ "cars": dict(bg="#0D2C54", ac="#FFB703", cover="ssh/cars.jpg", url="smartshelfhub.com"),
+ "planes": dict(bg="#13243D", ac="#FF8C42", cover="ssh/airplanes.jpg", url="smartshelfhub.com"),
+ "net": dict(bg="#0B2A3C", ac="#3DDC97", cover="ssh/internet.jpg", url="smartshelfhub.com"),
 }
 def P(kicker, title, body=None, image=None, sec=4.4, stats=None, st=None):
     d = {"kind": "point", "kicker": kicker, "title": title, "seconds": sec}
     if body: d["body"] = body
-    if image: d["image"] = "site/" + image
+    if image: d["image"] = image if "/" in image else "site/" + image
     if stats: d["stats"] = stats; d["statsTitle"] = st
     return d
 R = []  # (slug, book, hook_kicker, hook, [points], cta, tiktok_title, caption)
@@ -133,6 +136,65 @@ R.append(("net-passwords","net","Ages 8–12","Is your kid's password easy to *g
   P("Also","One account, *one* password","If one is found out, the others stay safe.","internet.jpg")],
   "Free password activity sheet","What makes a strong password? For kids",
   "Length matters most. A passphrase of unrelated words is long, hard to guess, and easier to remember. Kid-friendly guide and free activity sheet on smartshelfhub.com (link in bio).\n\n#onlinesafety #passwords #parentingtips"))
+
+KEEP = ["ef-7-ways","ef-how-much","ef-or-debt","cc-snowball-avalanche","cc-cant-pay-minimum","cc-balance-transfer",
+        "ai-what-is-ai","ai-chatbot","ai-chatgpt-safe","pc-four-jobs","pc-bug","net-how-it-works","net-phishing"]
+R = [r for r in R if r[0] in KEEP]
+# swap old lfthq covers inside points for the new smartshelfhub covers
+SW = {"emergency-fund.jpg":"ssh/emergency-fund.jpg","credit-card-debt.jpg":"ssh/credit-card-debt.jpg","ai.jpg":"ssh/ai.jpg",
+      "computers.jpg":"ssh/computers.jpg","internet.jpg":"ssh/internet.jpg","ai-book.jpg":"ssh/ai.jpg","computers-book.jpg":"ssh/computers.jpg","internet-book.jpg":"ssh/internet.jpg"}
+for r in R:
+    for pt in (r[4] or []):
+        img = pt.get("image","").replace("site/","")
+        if img in SW: pt["image"] = SW[img]
+MK="ssh/money-life-skills.jpg"; CA="ssh/cars.jpg"; AP="ssh/airplanes.jpg"
+R.append(("kids-money-jars","kids_money","Ages 8–12","A first budget for kids? Try 3 *jars.*",[
+  P("Jar 1","*Spend*","For small things now.",MK),
+  P("Jar 2","*Save*","For something they really want, step by step.",MK),
+  P("Jar 3","*Give*","For giving and sharing.",MK)],
+  "12 weekly money missions for kids","Spend, Save, Give: a first budget for kids",
+  "Splitting money into Spend, Save and Give is a simple first budget for kids 8–12. Money Life Skills for Kids turns it into 12 weekly missions. More on smartshelfhub.com (link in bio).\n\n#moneyforkids #parentingtips #financialliteracy"))
+R.append(("kids-money-game-coins","kids_money","For parents","Are game coins *real* money?",[
+  P("Short answer","*Yes*","Game coins and in-app purchases cost real dollars.",MK),
+  P("Before tapping buy","Stop and *think*","Is it a need or a want?",MK),
+  P("Then","Save up step by *step*","For the thing they really want.",MK)],
+  "Money Life Skills for Kids, ages 8–12","Are game coins real money? For kids",
+  "To a kid, game coins can feel like points. They cost real money. A kid-sized way to talk about in-app purchases and impulse buys, on smartshelfhub.com (link in bio).\n\n#moneyforkids #parentingtips #screentime"))
+R.append(("kids-money-mimi-eli","kids_money","New book","Tapping a phone at checkout looks like *magic* to a 9-year-old.",[
+  P("The story","Mimi loves a plan. Eli hates *waiting.*","Together they learn where money comes from and how to make it last.",MK),
+  P("Every chapter","A 5-minute money *mission*","Plus a real-life example, a quick quiz and a week checklist.",MK),
+  P("No allowance?","Every mission has a *no-money* option","The math is everyday adding and subtracting.",MK)],
+  "Book 1 in the Life Skills for Kids series","Money Life Skills for Kids ages 8–12",
+  "Kids follow Mimi and her little brother Eli as they learn to earn, save, budget and stop impulse spending. 12 chapters, one a week. On smartshelfhub.com (link in bio).\n\n#kidsbooks #moneyforkids #financialliteracy"))
+R.append(("cars-four-strokes","cars","How a car engine works","Suck, squeeze, bang, *blow.*",[
+  P("Stroke 1","*Intake*","The piston moves down and pulls in air and fuel.",CA),
+  P("Strokes 2 and 3","*Squeeze*, then *bang*","The mix gets squeezed, a spark lights it, and the piston is forced down.",CA),
+  P("Stroke 4","*Exhaust*","The piston pushes the burned gases out through the exhaust pipe.",CA)],
+  "Kid-friendly guide, ages 8–12","How does a car engine work? For kids",
+  "Most gas car engines repeat 4 steps: intake, compression, power, exhaust. Kids remember it as suck, squeeze, bang, blow. Full explainer on smartshelfhub.com (link in bio).\n\n#kidsstem #howcarswork #homeschool"))
+R.append(("cars-gas-diesel-electric","cars","Ages 8–12","Gas, diesel or electric: what's *different?*",[
+  P("Gas","A *spark* lights the fuel","The burst pushes pistons down, over and over.",CA),
+  P("Diesel","No spark *plugs*","It squeezes air so hard it gets hot enough to light the fuel.",CA),
+  P("Electric","No *pistons* at all","A battery powers a motor that spins the wheels. Hybrids use both.",CA)],
+  "How Cars Work for Kids, ages 8–12","Gas vs diesel vs electric cars for kids",
+  "Gas engines use spark plugs, diesels light fuel with squeezed hot air, and electric cars have no pistons at all. Explained for kids 8–12 on smartshelfhub.com (link in bio).\n\n#kidsstem #electriccars #homeschool"))
+R.append(("planes-four-forces","planes","How planes fly","A jet can weigh as much as 50 *elephants.* How does it fly?",[
+  P("Pulls down","*Weight*","Gravity tugging on everything on board.",AP),
+  P("Pushes up","*Lift*","The wings make it.",AP),
+  P("Forward and back","*Thrust* and *drag*","Engines push the plane forward. The air pushes back.",AP)],
+  "The four forces, explained for kids","How do airplanes fly? For kids",
+  "Weight, lift, thrust and drag. When a plane cruises, lift balances weight and thrust balances drag. Explained for kids 8–12 on smartshelfhub.com (link in bio).\n\n#kidsstem #aviation #homeschool"))
+R.append(("planes-engine-myth","planes","Fun fact","Lots of grown-ups get this *wrong* about planes.",[
+  P("Myth","Engines hold the plane *up*","They don't. Engines only push it forward.",AP),
+  P("Truth","The *wings* do the lifting","A wing turns air downward, and the air pushes the wing up.",AP),
+  P("Proof","Gliders have no *engine*","They stay up by trading height for speed.",AP)],
+  "How Airplanes Work for Kids, ages 8–12","What really holds a plane up?",
+  "Engines push a plane forward. The wings do the lifting, which is why gliders can fly with no engine at all. Explained for kids 8–12 on smartshelfhub.com (link in bio).\n\n#kidsstem #aviation #funfacts"))
+ORDER = ["ef-7-ways","kids-money-jars","cc-snowball-avalanche","cars-four-strokes","ai-what-is-ai","planes-four-forces",
+ "ef-how-much","net-how-it-works","cc-cant-pay-minimum","kids-money-game-coins","ai-chatbot","pc-four-jobs",
+ "ef-or-debt","planes-engine-myth","cc-balance-transfer","cars-gas-diesel-electric","ai-chatgpt-safe","kids-money-mimi-eli",
+ "pc-bug","net-phishing"]
+R.sort(key=lambda r: ORDER.index(r[0]))
 
 posts = []
 for k, (slug, book, hk, hook, pts, cta, ttl, cap) in enumerate(R):

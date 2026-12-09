@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Ages 8\u201312",
+      "title": "Gas, diesel or electric: what's *different?*",
+      "image": "ssh/cars.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Gas",
+      "title": "A *spark* lights the fuel",
+      "seconds": 4.4,
+      "body": "The burst pushes pistons down, over and over.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Diesel",
+      "title": "No spark *plugs*",
+      "seconds": 4.4,
+      "body": "It squeezes air so hard it gets hot enough to light the fuel.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Electric",
+      "title": "No *pistons* at all",
+      "seconds": 4.4,
+      "body": "A battery powers a motor that spins the wheels. Hybrids use both.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "How Cars Work for Kids, ages 8\u201312",
+      "image": "ssh/cars.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#0D2C54",
+  "accentColor": "#FFB703",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 34
+}

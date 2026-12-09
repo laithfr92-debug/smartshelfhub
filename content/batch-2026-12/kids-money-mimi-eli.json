@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "New book",
+      "title": "Tapping a phone at checkout looks like *magic* to a 9-year-old.",
+      "image": "ssh/money-life-skills.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "The story",
+      "title": "Mimi loves a plan. Eli hates *waiting.*",
+      "seconds": 4.4,
+      "body": "Together they learn where money comes from and how to make it last.",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Every chapter",
+      "title": "A 5-minute money *mission*",
+      "seconds": 4.4,
+      "body": "Plus a real-life example, a quick quiz and a week checklist.",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "No allowance?",
+      "title": "Every mission has a *no-money* option",
+      "seconds": 4.4,
+      "body": "The math is everyday adding and subtracting.",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Book 1 in the Life Skills for Kids series",
+      "image": "ssh/money-life-skills.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#0F3D2E",
+  "accentColor": "#FFD23F",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 12
+}

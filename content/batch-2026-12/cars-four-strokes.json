@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "How a car engine works",
+      "title": "Suck, squeeze, bang, *blow.*",
+      "image": "ssh/cars.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Stroke 1",
+      "title": "*Intake*",
+      "seconds": 4.4,
+      "body": "The piston moves down and pulls in air and fuel.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Strokes 2 and 3",
+      "title": "*Squeeze*, then *bang*",
+      "seconds": 4.4,
+      "body": "The mix gets squeezed, a spark lights it, and the piston is forced down.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Stroke 4",
+      "title": "*Exhaust*",
+      "seconds": 4.4,
+      "body": "The piston pushes the burned gases out through the exhaust pipe.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Kid-friendly guide, ages 8\u201312",
+      "image": "ssh/cars.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#0D2C54",
+  "accentColor": "#FFB703",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 34
+}

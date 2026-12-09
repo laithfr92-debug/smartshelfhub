@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Fun fact",
+      "title": "Lots of grown-ups get this *wrong* about planes.",
+      "image": "ssh/airplanes.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Myth",
+      "title": "Engines hold the plane *up*",
+      "seconds": 4.4,
+      "body": "They don't. Engines only push it forward.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Truth",
+      "title": "The *wings* do the lifting",
+      "seconds": 4.4,
+      "body": "A wing turns air downward, and the air pushes the wing up.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Proof",
+      "title": "Gliders have no *engine*",
+      "seconds": 4.4,
+      "body": "They stay up by trading height for speed.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "How Airplanes Work for Kids, ages 8\u201312",
+      "image": "ssh/airplanes.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#13243D",
+  "accentColor": "#FF8C42",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 12
+}

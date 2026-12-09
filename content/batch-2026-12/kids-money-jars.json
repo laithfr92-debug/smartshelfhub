@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Ages 8\u201312",
+      "title": "A first budget for kids? Try 3 *jars.*",
+      "image": "ssh/money-life-skills.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Jar 1",
+      "title": "*Spend*",
+      "seconds": 4.4,
+      "body": "For small things now.",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Jar 2",
+      "title": "*Save*",
+      "seconds": 4.4,
+      "body": "For something they really want, step by step.",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Jar 3",
+      "title": "*Give*",
+      "seconds": 4.4,
+      "body": "For giving and sharing.",
+      "image": "ssh/money-life-skills.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "12 weekly money missions for kids",
+      "image": "ssh/money-life-skills.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#0F3D2E",
+  "accentColor": "#FFD23F",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 12
+}

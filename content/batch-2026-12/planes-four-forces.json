@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "How planes fly",
+      "title": "A jet can weigh as much as 50 *elephants.* How does it fly?",
+      "image": "ssh/airplanes.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Pulls down",
+      "title": "*Weight*",
+      "seconds": 4.4,
+      "body": "Gravity tugging on everything on board.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Pushes up",
+      "title": "*Lift*",
+      "seconds": 4.4,
+      "body": "The wings make it.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Forward and back",
+      "title": "*Thrust* and *drag*",
+      "seconds": 4.4,
+      "body": "Engines push the plane forward. The air pushes back.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "The four forces, explained for kids",
+      "image": "ssh/airplanes.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#13243D",
+  "accentColor": "#FF8C42",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 12
+}

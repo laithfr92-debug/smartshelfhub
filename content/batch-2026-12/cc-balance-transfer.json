@@ -4,7 +4,7 @@
       "kind": "hook",
       "kicker": "Before you say yes",
       "title": "0% balance transfer? Ask these *first.*",
-      "image": "site/credit-card-debt.jpg",
+      "image": "ssh/credit-card-debt.jpg",
       "seconds": 3.4
     },
     {
@@ -47,7 +47,7 @@
     {
       "kind": "cta",
       "title": "The full 7-question checklist",
-      "image": "site/credit-card-debt.jpg",
+      "image": "ssh/credit-card-debt.jpg",
       "seconds": 4
     }
   ],
