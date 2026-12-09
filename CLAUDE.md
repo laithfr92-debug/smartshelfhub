@@ -59,6 +59,10 @@
 - **دفعة ريلز**: شوف `content/batch-2026-12/` (`make_specs.py` بيولّد الـ JSON والكابشنات، و`render_all.sh` بيرندر الكل على `out/batch/`).
 - الخط Montserrat محفوظ بـ `public/fonts/` لأن Google Fonts ما بيحمّل وقت الرندر هون.
 
+## الرابط بالفيديو والكابشن
+- **تيك توك وإنستغرام: الرابط `smartshelfhub.com`** (هاد اللي بالبايو). مش lfthq.com.
+- أقسامه: `/guides/money/`، `/guides/kids-internet/`، `/books/`، `/free-printables/`.
+
 ## طريقة النشر (مجرّبة)
 1. ارفع الفيديو على vidIQ: `vidiq_video_upload` مع `localFile`، شغّل الأمر اللي بيرجع، وبعدين نادي `vidiq_video_upload` بالـ `uploadId` لتاخد `videoUrl` عام.
 2. انشر بـ Metricool: `createScheduledPost`، والـ blogId هو `7484489`، والتوقيت `Asia/Riyadh`، والرابط بيروح بـ `media`.
