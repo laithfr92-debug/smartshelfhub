@@ -1,0 +1,66 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Credit card debt",
+      "title": "Snowball or avalanche: which plan is *yours?*",
+      "image": "site/credit-card-debt.jpg",
+      "seconds": 3.2
+    },
+    {
+      "kind": "point",
+      "kicker": "Both start the same",
+      "title": "Pay the *minimum* on every card",
+      "body": "Then put every extra dollar on one target card.",
+      "image": "site/debt-payoff-tracker.jpg",
+      "seconds": 4.3
+    },
+    {
+      "kind": "point",
+      "kicker": "Debt snowball",
+      "title": "*Smallest* balance first",
+      "body": "You clear a whole card sooner, and that win keeps you going.",
+      "image": "site/credit-card-debt-log.jpg",
+      "seconds": 4.5
+    },
+    {
+      "kind": "point",
+      "kicker": "Debt avalanche",
+      "title": "Highest *APR* first",
+      "body": "The most expensive debt shrinks first, so you usually pay less interest.",
+      "image": "site/debt-snowball-avalanche-planner.jpg",
+      "seconds": 4.7
+    },
+    {
+      "kind": "point",
+      "kicker": "In a made-up example",
+      "title": "Avalanche saved about *$173*",
+      "body": "Snowball paid off the first card 8 months sooner. Pick the one you'll stick with.",
+      "seconds": 5,
+      "statsTitle": "Total interest paid (hypothetical)",
+      "stats": [
+        {
+          "label": "Snowball",
+          "value": 3230,
+          "display": "$3,230"
+        },
+        {
+          "label": "Avalanche",
+          "value": 3057,
+          "display": "$3,057",
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "title": "Free planner + the full guide",
+      "image": "site/credit-card-debt.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "lfthq.com/money",
+  "bgColor": "#0B1E33",
+  "accentColor": "#F5C542",
+  "textColor": "#FFFFFF"
+}

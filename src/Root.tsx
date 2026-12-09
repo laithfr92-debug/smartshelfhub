@@ -1,4 +1,6 @@
 import "./index.css";
+import { PhotoReel, photoReelSchema, calcPhotoReel } from "./PhotoReel";
+import photoReelDefaults from "../content/drafts/2026-12-09_tiktok_snowball-vs-avalanche.json";
 import { Composition, Folder } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
@@ -14,6 +16,17 @@ import {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="PhotoReel"
+        component={PhotoReel}
+        schema={photoReelSchema}
+        fps={30}
+        width={1080}
+        height={1920}
+        durationInFrames={600}
+        calculateMetadata={calcPhotoReel}
+        defaultProps={photoReelDefaults as never}
+      />
       <Composition
         id="BookTipReel"
         component={BookTipReel}
