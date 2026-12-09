@@ -1,0 +1,5 @@
+- التاريخ: 2026-12-09 22:52 (الرياض)
+- المنصة: TikTok @smartshelfhub (بـ Metricool اسمه القديم lfthqbooks)
+- الملف: out/2026-12-09_tiktok_debt-snowball.mp4
+- Metricool post id: 461388622
+- الرابط بـ Metricool: https://app.metricool.com/planner/calendar?blogId=7484489&openWithPostUuid=5720595204575283307
