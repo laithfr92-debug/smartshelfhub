@@ -6,6 +6,7 @@ B = {
  "ai": dict(bg="#1E1B4B", ac="#FFC93C", cover="ssh/ai.jpg", url="smartshelfhub.com"),
  "pc": dict(bg="#0F2E4A", ac="#FF9F1C", cover="ssh/computers.jpg", url="smartshelfhub.com"),
  "kids_money": dict(bg="#0F3D2E", ac="#FFD23F", cover="ssh/money-life-skills.jpg", url="smartshelfhub.com"),
+ "conf": dict(bg="#3B2A5C", ac="#FFC857", cover="ssh/confidence.jpg", url="smartshelfhub.com"),
  "cars": dict(bg="#0D2C54", ac="#FFB703", cover="ssh/cars.jpg", url="smartshelfhub.com"),
  "planes": dict(bg="#13243D", ac="#FF8C42", cover="ssh/airplanes.jpg", url="smartshelfhub.com"),
  "net": dict(bg="#0B2A3C", ac="#3DDC97", cover="ssh/internet.jpg", url="smartshelfhub.com"),
@@ -137,8 +138,7 @@ R.append(("net-passwords","net","Ages 8–12","Is your kid's password easy to *g
   "Free password activity sheet","What makes a strong password? For kids",
   "Length matters most. A passphrase of unrelated words is long, hard to guess, and easier to remember. Kid-friendly guide and free activity sheet on smartshelfhub.com (link in bio).\n\n#onlinesafety #passwords #parentingtips"))
 
-KEEP = ["ef-7-ways","ef-how-much","ef-or-debt","cc-snowball-avalanche","cc-cant-pay-minimum","cc-balance-transfer",
-        "ai-what-is-ai","ai-chatbot","ai-chatgpt-safe","pc-four-jobs","pc-bug","net-how-it-works","net-phishing"]
+KEEP = ["ef-7-ways","ef-how-much","cc-snowball-avalanche","cc-cant-pay-minimum","ai-what-is-ai","ai-chatbot","pc-four-jobs","net-how-it-works"]
 R = [r for r in R if r[0] in KEEP]
 # swap old lfthq covers inside points for the new smartshelfhub covers
 SW = {"emergency-fund.jpg":"ssh/emergency-fund.jpg","credit-card-debt.jpg":"ssh/credit-card-debt.jpg","ai.jpg":"ssh/ai.jpg",
@@ -190,10 +190,41 @@ R.append(("planes-engine-myth","planes","Fun fact","Lots of grown-ups get this *
   P("Proof","Gliders have no *engine*","They stay up by trading height for speed.",AP)],
   "How Airplanes Work for Kids, ages 8–12","What really holds a plane up?",
   "Engines push a plane forward. The wings do the lifting, which is why gliders can fly with no engine at all. Explained for kids 8–12 on smartshelfhub.com (link in bio).\n\n#kidsstem #aviation #funfacts"))
-ORDER = ["ef-7-ways","kids-money-jars","cc-snowball-avalanche","cars-four-strokes","ai-what-is-ai","planes-four-forces",
- "ef-how-much","net-how-it-works","cc-cant-pay-minimum","kids-money-game-coins","ai-chatbot","pc-four-jobs",
- "ef-or-debt","planes-engine-myth","cc-balance-transfer","cars-gas-diesel-electric","ai-chatgpt-safe","kids-money-mimi-eli",
- "pc-bug","net-phishing"]
+CF="ssh/confidence.jpg"
+R.append(("conf-meet-mimi","conf","For girls 8–12","Butterflies before trying something *new?*",[
+  P("Meet Mimi","She's *eleven*","Some days she gets nervous, feels left out, or finds the online world confusing.",CF),
+  P("101 skills","One skill per *page*","Each with an \"I can\" goal, easy Try It steps, and the words to Say It.",CF),
+  P("Same day","Read it, then *try* it","Then check off Mimi's Mission.",CF)],
+  "Book 2 in the Life Skills for Kids series","Confidence and Life Skills for Girls 8–12",
+  "Mimi gets butterflies before anything new. This book gives girls 8–12 101 short skills they can read on their own and try the same day. On smartshelfhub.com (link in bio).\n\n#girlsconfidence #parentingtips #kidsbooks"))
+R.append(("conf-brave-skills","conf","Ages 8–12","Being brave is a skill. She can *practice* it.",[
+  P("Skill","Speak up in *class*","One of 101 short skills, written to the girl herself.",CF),
+  P("Skill","Ask for *help*","Easy Try It steps and the exact words to say.",CF),
+  P("Skill","Bounce back from a bad *grade*","Plus a Brave Badge to color at the end of the chapter.",CF)],
+  "101 skills, one per page","Brave skills for girls 8–12",
+  "Speaking up, asking for help, bouncing back from a bad grade. Bravery can be practiced, one small skill at a time. Confidence and Life Skills for Girls on smartshelfhub.com (link in bio).\n\n#girlsconfidence #raisinggirls #parentingtips"))
+R.append(("conf-online-safety","conf","For parents of girls 8–12","Scams and fake pictures. Is she ready *online?*",[
+  P("Skill","Keep private info *private*","Short, clear steps she can read on her own.",CF),
+  P("Skill","Spot *scams* and fake pictures","Part of the staying-safe-online chapter.",CF),
+  P("Skill","Know *who* to tell","Talk It Over boxes help her bring tricky topics to you.",CF)],
+  "Confidence and Life Skills for Girls","Online safety skills for girls 8–12",
+  "Private info, scams, fake pictures, and who to tell. Online safety skills written for girls 8–12, with Talk It Over boxes for parents. On smartshelfhub.com (link in bio).\n\n#onlinesafety #raisinggirls #parentingtips"))
+R.append(("cars-crankshaft","cars","Ages 8–12","Pistons go up and down. So how do wheels go *round?*",[
+  P("The link","The *crankshaft*","Each piston is joined to it by a rod.",CA),
+  P("Think of a bike","Legs push *pedals*","Pistons push down and turn the crankshaft the same way.",CA),
+  P("Then","Gears in the *transmission*","They trade speed for pulling power and send it to the wheels.",CA)],
+  "How Cars Work for Kids, ages 8–12","How does an engine turn the wheels?",
+  "Pistons move up and down, wheels spin around. The crankshaft connects them, like legs pushing bike pedals. Explained for kids 8–12 on smartshelfhub.com (link in bio).\n\n#kidsstem #howcarswork #homeschool"))
+R.append(("planes-jet-balloon","planes","Ages 8–12","A jet engine works like a *balloon.*",[
+  P("Step 1","Air *in*","The engine pulls in a huge amount of air at the front.",AP),
+  P("Step 2","Squeeze and *burn*","It squeezes the air, mixes it with fuel and burns it.",AP),
+  P("Step 3","Hot gas *out*","Gas rushes out the back, and the plane gets pushed forward. Like a balloon you let go.",AP)],
+  "How Airplanes Work for Kids, ages 8–12","How does a jet engine work? For kids",
+  "Let go of a blown-up balloon and it zooms the other way. A jet engine uses the same idea. Explained for kids 8–12 on smartshelfhub.com (link in bio).\n\n#kidsstem #aviation #homeschool"))
+ORDER = ["kids-money-jars","planes-four-forces","conf-meet-mimi","ef-7-ways","cars-four-strokes","ai-what-is-ai",
+ "kids-money-game-coins","planes-engine-myth","cc-snowball-avalanche","conf-brave-skills","cars-gas-diesel-electric","pc-four-jobs",
+ "kids-money-mimi-eli","planes-jet-balloon","ef-how-much","conf-online-safety","cars-crankshaft","ai-chatbot",
+ "cc-cant-pay-minimum","net-how-it-works"]
 R.sort(key=lambda r: ORDER.index(r[0]))
 
 posts = []

@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "For parents of girls 8\u201312",
+      "title": "Scams and fake pictures. Is she ready *online?*",
+      "image": "ssh/confidence.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Skill",
+      "title": "Keep private info *private*",
+      "seconds": 4.4,
+      "body": "Short, clear steps she can read on her own.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Skill",
+      "title": "Spot *scams* and fake pictures",
+      "seconds": 4.4,
+      "body": "Part of the staying-safe-online chapter.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Skill",
+      "title": "Know *who* to tell",
+      "seconds": 4.4,
+      "body": "Talk It Over boxes help her bring tricky topics to you.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Confidence and Life Skills for Girls",
+      "image": "ssh/confidence.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#3B2A5C",
+  "accentColor": "#FFC857",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 34
+}

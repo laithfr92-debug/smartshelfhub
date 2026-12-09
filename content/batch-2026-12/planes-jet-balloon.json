@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Ages 8\u201312",
+      "title": "A jet engine works like a *balloon.*",
+      "image": "ssh/airplanes.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Step 1",
+      "title": "Air *in*",
+      "seconds": 4.4,
+      "body": "The engine pulls in a huge amount of air at the front.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Step 2",
+      "title": "Squeeze and *burn*",
+      "seconds": 4.4,
+      "body": "It squeezes the air, mixes it with fuel and burns it.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Step 3",
+      "title": "Hot gas *out*",
+      "seconds": 4.4,
+      "body": "Gas rushes out the back, and the plane gets pushed forward. Like a balloon you let go.",
+      "image": "ssh/airplanes.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "How Airplanes Work for Kids, ages 8\u201312",
+      "image": "ssh/airplanes.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#13243D",
+  "accentColor": "#FF8C42",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 12
+}

@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "For girls 8\u201312",
+      "title": "Butterflies before trying something *new?*",
+      "image": "ssh/confidence.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Meet Mimi",
+      "title": "She's *eleven*",
+      "seconds": 4.4,
+      "body": "Some days she gets nervous, feels left out, or finds the online world confusing.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "101 skills",
+      "title": "One skill per *page*",
+      "seconds": 4.4,
+      "body": "Each with an \"I can\" goal, easy Try It steps, and the words to Say It.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Same day",
+      "title": "Read it, then *try* it",
+      "seconds": 4.4,
+      "body": "Then check off Mimi's Mission.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Book 2 in the Life Skills for Kids series",
+      "image": "ssh/confidence.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#3B2A5C",
+  "accentColor": "#FFC857",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 24
+}

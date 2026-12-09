@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Ages 8\u201312",
+      "title": "Pistons go up and down. So how do wheels go *round?*",
+      "image": "ssh/cars.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "The link",
+      "title": "The *crankshaft*",
+      "seconds": 4.4,
+      "body": "Each piston is joined to it by a rod.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Think of a bike",
+      "title": "Legs push *pedals*",
+      "seconds": 4.4,
+      "body": "Pistons push down and turn the crankshaft the same way.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Then",
+      "title": "Gears in the *transmission*",
+      "seconds": 4.4,
+      "body": "They trade speed for pulling power and send it to the wheels.",
+      "image": "ssh/cars.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "How Cars Work for Kids, ages 8\u201312",
+      "image": "ssh/cars.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#0D2C54",
+  "accentColor": "#FFB703",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 0
+}

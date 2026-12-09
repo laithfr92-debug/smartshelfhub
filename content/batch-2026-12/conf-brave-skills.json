@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Ages 8\u201312",
+      "title": "Being brave is a skill. She can *practice* it.",
+      "image": "ssh/confidence.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Skill",
+      "title": "Speak up in *class*",
+      "seconds": 4.4,
+      "body": "One of 101 short skills, written to the girl herself.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Skill",
+      "title": "Ask for *help*",
+      "seconds": 4.4,
+      "body": "Easy Try It steps and the exact words to say.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Skill",
+      "title": "Bounce back from a bad *grade*",
+      "seconds": 4.4,
+      "body": "Plus a Brave Badge to color at the end of the chapter.",
+      "image": "ssh/confidence.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "101 skills, one per page",
+      "image": "ssh/confidence.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "smartshelfhub.com",
+  "bgColor": "#3B2A5C",
+  "accentColor": "#FFC857",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 12
+}
