@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Budget tip",
+      "title": "Bills you *knew* were coming still feel like emergencies?",
+      "image": "site/emergency-fund.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Sinking fund",
+      "title": "Save for *expected* bills bit by bit",
+      "seconds": 4.4,
+      "body": "Car insurance, school costs, holiday gifts, renewals.",
+      "image": "site/monthly-budget-worksheet.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "The math",
+      "title": "Goal \u00f7 months = *monthly* amount",
+      "seconds": 4.6,
+      "body": "A $600 bill due in 6 months means $100 a month. Just an illustration.",
+      "stats": [
+        {
+          "label": "Bill due in 6 months",
+          "value": 600,
+          "display": "$600"
+        },
+        {
+          "label": "Save each month",
+          "value": 100,
+          "display": "$100",
+          "highlight": true
+        }
+      ],
+      "statsTitle": "Example"
+    },
+    {
+      "kind": "point",
+      "kicker": "Two jobs",
+      "title": "Emergency fund for *surprises*",
+      "seconds": 4.4,
+      "body": "Sinking fund for bills you can see coming. Many people keep both.",
+      "image": "site/emergency-fund-tracker.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Start one with the free guide",
+      "image": "site/emergency-fund.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "lfthq.com/money",
+  "bgColor": "#0E3B3F",
+  "accentColor": "#F2C14E",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 34
+}

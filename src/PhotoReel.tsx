@@ -4,6 +4,7 @@ import { zColor } from "@remotion/zod-types";
 import {
   AbsoluteFill,
   Img,
+  Audio,
   interpolate,
   spring,
   staticFile,
@@ -46,6 +47,8 @@ export const photoReelSchema = z.object({
   bgColor: zColor(),
   accentColor: zColor(),
   textColor: zColor(),
+  music: z.string().optional(),
+  musicStartSeconds: z.number().optional(),
 });
 
 type Props = z.infer<typeof photoReelSchema>;
@@ -327,7 +330,7 @@ const SceneView: React.FC<{ scene: Scene; p: Props; index: number; count: number
         <Backdrop image={scene.image} bg={p.bgColor} accent={p.accentColor} />
         <AbsoluteFill style={{ padding: `${SAFE.top + 60}px ${SAFE.side}px 0` }}>
           {kicker}
-          <Words text={scene.title} size={118} accent={p.accentColor} />
+          <Words text={scene.title} size={scene.title.length > 46 ? 96 : 118} accent={p.accentColor} />
           {scene.body ? (
             <div style={{ marginTop: 36, fontSize: 46, fontWeight: 600, opacity: 0.85 }}>
               <Words text={scene.body} size={46} weight={600} accent={p.accentColor} delay={18} />
@@ -430,9 +433,26 @@ const Progress: React.FC<{ accent: string }> = ({ accent }) => {
   );
 };
 
+const Music: React.FC<{ src: string; startSeconds: number }> = ({ src, startSeconds }) => {
+  const { durationInFrames, fps } = useVideoConfig();
+  return (
+    <Audio
+      src={staticFile(src)}
+      startFrom={Math.round(startSeconds * fps)}
+      volume={(f) =>
+        interpolate(f, [0, 15, durationInFrames - 30, durationInFrames - 1], [0, 0.55, 0.55, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        })
+      }
+    />
+  );
+};
+
 export const PhotoReel: React.FC<Props> = (p) => {
   return (
     <AbsoluteFill style={{ fontFamily, color: p.textColor, background: p.bgColor }}>
+      {p.music ? <Music src={p.music} startSeconds={p.musicStartSeconds ?? 0} /> : null}
       <TransitionSeries>
         {p.scenes.map((scene, i) => (
           <React.Fragment key={i}>

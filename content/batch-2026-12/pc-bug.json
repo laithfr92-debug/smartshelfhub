@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Ages 8\u201312",
+      "title": "Why do apps freeze? Meet the *bug.*",
+      "image": "site/computers.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "What it is",
+      "title": "A *mistake* in a program",
+      "seconds": 4.4,
+      "body": "Programs are exact lists of steps, and people write them.",
+      "image": "site/what-is-a-computer-bug-activity-sheet.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Try this",
+      "title": "Socks \u2192 tie laces \u2192 *shoes?*",
+      "seconds": 4.4,
+      "body": "A person spots the problem. A computer follows the steps exactly.",
+      "image": "site/computers.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Fun fact: 1947",
+      "title": "A real *moth* in a computer",
+      "seconds": 4.4,
+      "body": "Engineers taped it into their logbook. \"Bug\" was already used for technical problems.",
+      "image": "site/computers-book.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Free computer bug activity sheet",
+      "image": "site/computers.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "lfthq.com/learn",
+  "bgColor": "#0F2E4A",
+  "accentColor": "#FF9F1C",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 34
+}

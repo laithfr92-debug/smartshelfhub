@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Before you say yes",
+      "title": "0% balance transfer? Ask these *first.*",
+      "image": "site/credit-card-debt.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Question 1",
+      "title": "What's the transfer *fee?*",
+      "seconds": 4.4,
+      "body": "Often a percentage of what you move. Work out the dollar amount.",
+      "image": "site/credit-card-debt-log.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Question 2",
+      "title": "When does the *0%* end?",
+      "seconds": 4.4,
+      "body": "And what rate applies to anything still left after that.",
+      "image": "site/debt-snowball-avalanche-planner.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Do the math",
+      "title": "$4,000 + 3% fee = *$4,120*",
+      "seconds": 4.8,
+      "body": "Over a 15-month promo, about $275 a month clears it in time. Hypothetical example.",
+      "stats": [
+        {
+          "label": "Balance moved",
+          "value": 4000,
+          "display": "$4,000"
+        },
+        {
+          "label": "With 3% fee",
+          "value": 4120,
+          "display": "$4,120",
+          "highlight": true
+        }
+      ],
+      "statsTitle": "Hypothetical example"
+    },
+    {
+      "kind": "cta",
+      "title": "The full 7-question checklist",
+      "image": "site/credit-card-debt.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "lfthq.com/money",
+  "bgColor": "#0B1E33",
+  "accentColor": "#F5C542",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 24
+}

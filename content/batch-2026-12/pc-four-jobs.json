@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Ages 8\u201312",
+      "title": "Every computer does just *4* jobs",
+      "image": "site/computers.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Job 1",
+      "title": "*Input*",
+      "seconds": 4.4,
+      "body": "Taking in information: keyboard, mouse, microphone.",
+      "image": "site/how-computers-work-activity-sheet.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Jobs 2 and 3",
+      "title": "*Processing* and *storage*",
+      "seconds": 4.4,
+      "body": "Following instructions, then keeping information for later.",
+      "image": "site/computers.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Job 4",
+      "title": "*Output*",
+      "seconds": 4.4,
+      "body": "Showing or sending a result: screen, speakers, printer.",
+      "image": "site/parts-of-a-computer-activity-sheet.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Free activity sheet for kids",
+      "image": "site/computers.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "lfthq.com/learn",
+  "bgColor": "#0F2E4A",
+  "accentColor": "#FF9F1C",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 0
+}

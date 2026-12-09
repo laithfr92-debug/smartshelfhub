@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "AI for kids",
+      "title": "Why can AI mix up *cats* and *dogs?*",
+      "image": "site/ai.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Training data",
+      "title": "AI learns from *examples*",
+      "seconds": 4.4,
+      "body": "Like pictures labeled \"cat\" or \"dog.\"",
+      "image": "site/how-artificial-intelligence-works-activity-sheet.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "The catch",
+      "title": "Dogs on *grass*, cats on sofas",
+      "seconds": 4.4,
+      "body": "If every example looks like that, the model might learn \"grass means dog.\"",
+      "image": "site/ai.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Data bias",
+      "title": "Variety beats *quantity* alone",
+      "seconds": 4.4,
+      "body": "Show it a cat on grass, and it may get confused.",
+      "image": "site/ai-book.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Free kids' explainer + activity sheet",
+      "image": "site/ai.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "lfthq.com/learn",
+  "bgColor": "#1E1B4B",
+  "accentColor": "#FFC93C",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 34
+}

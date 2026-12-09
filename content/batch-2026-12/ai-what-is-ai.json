@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "For parents & teachers",
+      "title": "How do you explain *AI* to a kid?",
+      "image": "site/ai.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Start here",
+      "title": "AI is *software*",
+      "seconds": 4.4,
+      "body": "It runs on ordinary computers. It has no feelings or wishes.",
+      "image": "site/ai.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Machine learning",
+      "title": "It learns from *examples*",
+      "seconds": 4.4,
+      "body": "Show it thousands of labeled handwritten 7s, and it finds the patterns.",
+      "image": "site/how-artificial-intelligence-works-activity-sheet.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "The real test",
+      "title": "Can it handle *new* examples?",
+      "seconds": 4.4,
+      "body": "If it only works on its practice pictures, it just memorized them.",
+      "image": "site/ai-book.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Free activity sheet + kids' guide",
+      "image": "site/ai.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "lfthq.com/learn",
+  "bgColor": "#1E1B4B",
+  "accentColor": "#FFC93C",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 0
+}

@@ -1,0 +1,47 @@
+{
+  "scenes": [
+    {
+      "kind": "hook",
+      "kicker": "Emergency fund",
+      "title": "How much should your emergency fund *be?*",
+      "image": "site/emergency-fund.jpg",
+      "seconds": 3.4
+    },
+    {
+      "kind": "point",
+      "kicker": "Step 1",
+      "title": "Look at your last *surprise* bills",
+      "seconds": 4.4,
+      "body": "A car repair, an urgent care visit, a phone that died.",
+      "image": "site/emergency-fund-tracker.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Starter goal",
+      "title": "Use the *biggest* one",
+      "seconds": 4.4,
+      "body": "Example: a $600 car repair means a $600 starter fund. Use your own numbers.",
+      "image": "site/emergency-fund.jpg"
+    },
+    {
+      "kind": "point",
+      "kicker": "Full goal",
+      "title": "A few months of *essentials*",
+      "seconds": 4.4,
+      "body": "Housing, utilities, food, transportation, insurance and minimum debt payments.",
+      "image": "site/monthly-budget-worksheet.jpg"
+    },
+    {
+      "kind": "cta",
+      "title": "Pick your number with the free guide",
+      "image": "site/emergency-fund.jpg",
+      "seconds": 4
+    }
+  ],
+  "url": "lfthq.com/money",
+  "bgColor": "#0E3B3F",
+  "accentColor": "#F2C14E",
+  "textColor": "#FFFFFF",
+  "music": "music/calm-lofi.mp3",
+  "musicStartSeconds": 12
+}
